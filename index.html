@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>モグラたたき</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="start-screen" class="start-screen">
+    <div class="start-screen-card">
+      <div class="start-mole-preview" aria-hidden="true">
+        <span class="target-figure target-mole mole-preview">
+          <span class="mole-simple-head"></span>
+          <span class="mole-simple-nose"></span>
+        </span>
+      </div>
+
+      <h1 class="start-title">モグラたたき</h1>
+      <p class="start-tagline">モグラだけをたたいて<br>高得点を目指そう！</p>
+
+      <ul class="start-rules">
+        <li>茶色い<strong>モグラ</strong>を左クリック → <strong>+10</strong> 点</li>
+        <li>モグラ<strong>以外</strong>をたたくと <strong>-10</strong> 点</li>
+        <li>制限時間は <strong>30</strong> 秒</li>
+      </ul>
+
+      <button id="enter-game-btn" type="button" class="btn btn-start">スタート！</button>
+    </div>
+  </div>
+
+  <div id="game-screen" class="game-screen is-hidden" hidden>
+    <div class="game-wrapper">
+      <header class="header">
+        <h1>モグラたたき</h1>
+        <p class="subtitle">モグラだけをたたこう！それ以外は減点</p>
+      </header>
+
+      <div class="hud">
+        <div class="hud-item">
+          <span class="hud-label">スコア</span>
+          <span id="score" class="hud-value">0</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">残り時間</span>
+          <span id="time" class="hud-value">30</span>
+        </div>
+      </div>
+
+      <div id="board" class="board" aria-label="モグラたたきボード"></div>
+
+      <div class="controls">
+        <button id="replay-btn" type="button" class="btn btn-primary is-hidden">もう一度プレイ</button>
+        <button id="title-btn" type="button" class="btn btn-secondary is-hidden">タイトルへ</button>
+        <p id="message" class="message"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
